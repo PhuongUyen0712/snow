@@ -1,0 +1,201 @@
+ticket_id,ticket_body,topic_id,topic_name
+T-0001,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0002,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0003,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0004,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0005,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0006,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0007,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0008,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0009,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0010,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0011,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0012,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0013,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0014,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0015,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0016,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0017,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0018,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0019,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0020,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0021,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0022,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0023,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0024,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0025,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0026,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0027,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0028,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0029,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0030,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0031,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0032,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0033,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0034,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0035,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0036,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0037,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0038,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0039,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0040,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0041,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0042,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0043,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0044,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0045,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0046,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0047,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0048,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0049,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0050,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0051,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0052,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0053,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0054,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0055,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0056,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0057,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0058,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0059,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0060,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0061,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0062,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0063,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0064,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0065,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0066,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0067,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0068,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0069,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0070,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0071,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0072,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0073,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0074,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0075,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0076,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0077,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0078,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0079,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0080,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0081,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0082,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0083,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0084,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0085,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0086,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0087,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0088,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0089,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0090,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0091,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0092,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0093,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0094,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0095,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0096,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0097,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0098,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0099,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0100,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0101,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0102,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0103,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0104,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0105,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0106,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0107,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0108,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0109,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0110,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0111,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0112,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0113,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0114,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0115,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0116,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0117,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0118,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0119,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0120,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0121,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0122,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0123,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0124,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0125,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0126,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0127,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0128,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0129,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0130,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0131,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0132,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0133,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0134,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0135,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0136,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0137,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0138,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0139,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0140,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0141,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0142,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0143,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0144,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0145,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0146,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0147,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0148,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0149,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0150,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0151,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0152,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0153,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0154,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0155,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0156,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0157,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0158,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0159,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0160,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0161,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0162,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0163,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0164,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0165,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0166,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0167,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0168,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0169,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0170,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0171,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0172,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0173,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0174,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0175,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0176,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0177,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0178,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0179,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0180,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
+T-0181,My login password doesn't work.,12,12_password doesnt_login password_doesnt_doesnt work_work
+T-0182,"I cannot access my account, please reset my password.",17,17_access_access account_account_account reset_reset password
+T-0183,Failed login attempt.,13,13_login attempt_attempt_failed login_failed_login
+T-0184,How do I reset my password?,16,16_reset_reset password_password_writing say_feature
+T-0185,What is the policy for password strength?,10,10_password strength_policy password_policy_strength_password
+T-0186,"The server is down, I see a 500 error.",7,7_error_server error_server_writing say_details
+T-0187,"Website is not loading, connection timed out.",2,2_loading_website loading_website_loading connection_connection timed
+T-0188,Cannot connect to the production server.,6,6_production server_production_connect production_connect_server
+T-0189,"Service unavailable, please check.",5,5_check_unavailable check_unavailable_service_service unavailable
+T-0190,I have a question about my invoice.,15,15_question invoice_question_invoice_writing say_great
+T-0191,Can you explain this charge on my bill?,4,4_explain_explain charge_charge_writing say_great add
+T-0192,"Billing issue, I was overcharged.",1,1_overcharged_billing_billing overcharged_writing say_ignore
+T-0193,Payment failed for last month's invoice.,14,14_payment_months_months invoice_failed months_payment failed
+T-0194,How to update my credit card details?,8,8_card_card details_details_credit card_credit
+T-0195,I want to request a new feature.,11,11_request_request new_want request_want_new feature
+T-0196,Please add integration for Slack.,19,19_add integration_integration slack_integration_slack_add
+T-0197,It would be great if you could add feature X.,18,18_add feature_great_great add_add_feature
+T-0198,Suggestion for improvement: new dashboard.,9,9_dashboard_new dashboard_suggestion_improvement_improvement new
+T-0199,"Hello, just writing to say thank you for the support.",3,3_writing say_say_just writing_just_writing
+T-0200,"This is not relevant, ignore this ticket.",0,0_relevant ignore_relevant_ignore_writing say_great
